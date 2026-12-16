@@ -1,0 +1,26 @@
+{
+  "username": "Amanydv16",
+  "name": "Aman Yadav",
+  "accent": "#d7ff3c",
+  "prompt": "Who Am I ?",
+  "roles": ["Full-stack engineer", "Backend & APIs", "ML & data science"],
+  "chips": ["@Amanydv16", "Python · FastAPI · React"],
+  "headlines": [
+    "Building practical AI-powered solutions.",
+    "Turning ideas into reliable software.",
+    "Backend, APIs and machine learning in Python."
+  ],
+  "about": "Full-stack software engineer focused on backend and API development, with a passion for machine learning and data science. I build with Python, FastAPI, Django and React: royalty valuation engines, notification services, expense trackers and ML prediction models.",
+  "now": "building the MoneTunes advance royalty engine.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "@Amanydv16", "url": "https://github.com/Amanydv16"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "Advance-royalty-model", "description": "Royalty advance sizing and valuation engine for music catalogs, built on FastAPI.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Notification-Service", "description": "Multi-channel notification service with retries, circuit breaker and rate limiting.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Smart-Expenese-Tracker", "description": "FastAPI expense tracker REST API with a dark Chart.js analytics dashboard.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Beat_well", "description": "Machine learning model that predicts heart disease risk, with a live demo.", "language": "Jupyter Notebook", "language_color": "#DA5B0B"}
+  ],
+  "tools": ["py", "ts", "js", "java", "react", "nodejs", "django", "fastapi", "postgres", "mongodb", "redis", "docker"]
+}
