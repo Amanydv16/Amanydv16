@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Aman Yadav. Full-stack engineer / Backend &amp; APIs / ML &amp; data science.">
+  <img src="assets/hero.svg" width="100%" alt="Aman Yadav. Full-stack engineer / Backend &amp; APIs / ML &amp; data Analyst.">
 </p>
 
 <p align="center">
