@@ -31,6 +31,7 @@ query($login: String!, $after: String) {
       totalCommitContributions
       totalPullRequestContributions
       totalIssueContributions
+      restrictedContributionsCount
       contributionCalendar {
         totalContributions
         weeks { contributionDays { contributionCount weekday date } }
@@ -77,6 +78,7 @@ def fetch(login, token):
         "commits": cc["totalCommitContributions"],
         "prs": cc["totalPullRequestContributions"],
         "issues": cc["totalIssueContributions"],
+        "private": cc["restrictedContributionsCount"],
         "stars": sum(r["stargazerCount"] for r in repos),
         "forks": sum(r["forkCount"] for r in repos),
         "repos": user["repositories"]["totalCount"],
@@ -207,6 +209,13 @@ def render(d):
                  f'<text x="{x + 14}" y="{y + 74}" {MONO} font-size="10.5" fill="#6d7190">{sub}</text>')
         o.append(appear(inner, b))
         o.append(countup(x + 14, y + 57, val, b + .3, 28, ACCENT if i < 2 else "#ffffff"))
+
+    # private contributions: one wide tile under the grid
+    y, w, b = y0 + 3 * (th + gap), 2 * tw + gap, 1.9
+    o.append(appear(f'<rect x="{x0}" y="{y}" width="{w}" height="60" rx="14" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>'
+                    f'<text x="{x0 + 14}" y="{y + 26}" {FONT} font-size="13" fill="#a9adc6">private contributions</text>'
+                    f'<text x="{x0 + 14}" y="{y + 45}" {MONO} font-size="10.5" fill="#6d7190">12 months</text>', b))
+    o.append(countup(x0 + w - 14, y + 40, d["private"], b + .3, 28, ACCENT, anchor="end"))
 
     # languages: donut that draws itself, then turns slowly
     total = sum(v[0] for _, v in d["langs"]) or 1
